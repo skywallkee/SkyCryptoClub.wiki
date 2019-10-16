@@ -74,8 +74,8 @@ During the lifespan of the feature development, the lead should watch the `maste
 If the branch does not exist yet (check with the Lead), create the branch locally and then push to GitHub. A feature branch should always be 'publicly' available. That is, development should never exist in just one developer's local branch.
 
 ```
-$ git checkout -b feature-id master                 // creates a local branch for the new feature
-$ git push origin feature-id                        // makes the new feature remotely available
+$ git checkout -b fe_id master                 // creates a local branch for the new feature
+$ git push origin fe_id                        // makes the new feature remotely available
 ```
 
 Periodically, changes made to `master` (if any) should be merged back into your feature branch.
