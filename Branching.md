@@ -74,14 +74,14 @@ During the lifespan of the feature development, the lead should watch the `maste
 If the branch does not exist yet (check with the Lead), create the branch locally and then push to GitHub. A feature branch should always be 'publicly' available. That is, development should never exist in just one developer's local branch.
 
 ```
-$ git checkout -b fe_id master                 // creates a local branch for the new feature
+$ git checkout -b fe_id origin/master                 // creates a local branch for the new feature
 $ git push origin fe_id                        // makes the new feature remotely available
 ```
 
 Periodically, changes made to `master` (if any) should be merged back into your feature branch.
 
 ```
-$ git merge master                                  // merges changes from master into feature branch
+$ git merge origin/master                                  // merges changes from master into feature branch
 ```
 
 When development on the feature is complete, the lead (or engineer in charge) should merge changes into `master` and then make sure the remote branch is deleted.
@@ -110,14 +110,14 @@ Although likelihood will be less, during the lifespan of the bug development, th
 If the branch does not exist yet (check with the Lead), create the branch locally and then push to GitHub. A bug branch should always be 'publicly' available. That is, development should never exist in just one developer's local branch.
 
 ```
-$ git checkout -b bug_id master                     // creates a local branch for the new bug
+$ git checkout -b bug_id origin/master                     // creates a local branch for the new bug
 $ git push origin bug_id                            // makes the new bug remotely available
 ```
 
 Periodically, changes made to `master` (if any) should be merged back into your bug branch.
 
 ```
-$ git merge master                                  // merges changes from master into bug branch
+$ git merge origin/master                                  // merges changes from master into bug branch
 ```
 
 When development on the bug is complete, [the Lead] should merge changes into `master` and then make sure the remote branch is deleted.
