@@ -1,0 +1,7 @@
+# API available commands and permissions
+
+| Route | Method | Parameters | Result |
+| :---: | :---: | :---: | :--- |
+| '/' | GET | None | Welcome message redirecting on this page |
+| '/login/' | POST | username<br/>password<br/>2FA | Authentication Token or Failure Message<br/><br/>{<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"message": "Result Here"<br/>}<br/><br/>Possible messages:<br/>"message": "thisisyourtoken"<br/>"message": "Incorrect Username or Password"<br/>"message": "Invalid 2FA Code" |
+| '/register/' | POST | email<br/>username<br/>password | Message of success/failure<br/><br/>{<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"message": "Result Message"<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"code":"Request Code"<br/>}<br/><br/>Possible messages and codes:<br/>"Your account has been created!" "201"<br/>"Username length must be at least 4" "400"<br/>"Username already exists" "400"<br/>"E-Mail already exists" "400"<br/>"E-Mail is incorrect" "400"<br/>"Password must have at least 6 characters" "400"<br/>"Password must contain at least one small letter" "400"<br/>"Password must contain at least one capital letter" "400"<br/>"Password must contain at least one number or special character" "400" |
