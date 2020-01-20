@@ -1,5 +1,3 @@
-# API available commands and permissions
-
 | Route | Method | Parameters | Result |
 | :---: | :---: | :---: | :--- |
 | '/' | GET | None | Welcome message redirecting on this page |
